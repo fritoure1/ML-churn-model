@@ -1,0 +1,13 @@
+# Fichiers système Mac
+.DS_Store
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Données générées (Optionnel, mais bonne pratique)
+# data/processed/telco_clean.csv
+# top_at_risk_client.csv
+
+# Modèles sauvegardés (Optionnel)
+# Notebooks/churn_model_xgb.joblib
